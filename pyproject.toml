@@ -1,0 +1,28 @@
+[project]
+name = "chumpy"
+version = "0.70"
+description = "chumpy - Python for easy algebra and optimization"
+readme = "README.md"
+authors = [
+    { name = "Matthew Loper", email = "matt.loper@gmail.com" }
+]
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+dependencies = [
+    "numpy>=1.8.1",
+    "scipy>=0.13.0",
+    "six>=1.11.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.setuptools]
+packages = ["chumpy"]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
